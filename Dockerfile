@@ -1,4 +1,4 @@
-from registry.gitlab.steamos.cloud/steamrt/steamrt4/sdk:4.0.20261021.265997
+from registry.gitlab.steamos.cloud/steamrt/steamrt4/sdk:4.0.20261110.268882
 
 ENV OUTPUT_DIR=/output
 ENV DATA_DIR=/data
